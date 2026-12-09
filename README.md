@@ -1,17 +1,23 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/byescaleira-dark.svg">
+  <img src="assets/byescaleira-light.svg" alt="byescaleira" width="100%">
+</picture>
 
-### Measure first. Then build.
+I'm Rafael Escaleira. I build apps for Apple platforms in Swift and SwiftUI, from iPhone to Vision Pro, in Curitiba, Brazil.
 
-</div>
+I'm also the founder of [byescaleira](https://byescaleira.com), a technology company that builds automation and custom software for owner-led companies.
 
-I'm Rafael Escaleira, founder of byescaleira, a technology company based in Curitiba, Brazil.
+### What I'm building
 
-We build automation and custom software, with artificial intelligence, for owner-led companies. We also build our own products.
+These apps are not on the App Store yet. I build them in the open.
 
-Every project starts the same way. We watch the work as it happens today, measure the starting point and write the problem on one page. Only then do we build.
+- [Cashly](https://github.com/byescaleira/cashly): a private budget app for iPhone and iPad.
+- [Gaffer](https://github.com/byescaleira/gaffer): reads the scene and sets exposure, white balance and shutter on the iPhone camera.
+- [Fiscal](https://github.com/byescaleira/fiscal): votes, spending and elections in Brazil, from official data. An iOS app and a Go server.
+- [Markly](https://github.com/byescaleira/markly): a markdown reader for iPhone, Mac, Apple TV and Vision Pro.
 
----
+### How I work
 
-My career before byescaleira is on LinkedIn.
+Every change starts on paper: the problem, the plan and what done looks like. Only then comes the code, written with AI agents and reviewed against that plan.
 
 [byescaleira.com](https://byescaleira.com) · [LinkedIn](https://www.linkedin.com/in/rafael-escaleira) · [X](https://x.com/byescaleira)
