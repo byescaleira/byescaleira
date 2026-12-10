@@ -43,7 +43,7 @@ Small teams of agents that research, plan, write and review the work, with a per
 
 ## Find me
 
-[byescaleira.com](https://byescaleira.com) · [LinkedIn](https://www.linkedin.com/in/rafael-escaleira) · [X](https://x.com/byescaleira)
+[byescaleira.com](https://byescaleira.com) · [LinkedIn](https://www.linkedin.com/in/byescaleira/) · [X](https://x.com/byescaleira)
 
 ---
 
