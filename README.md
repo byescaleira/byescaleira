@@ -17,7 +17,7 @@ The four byescaleira products, in Swift and SwiftUI. All of them are under const
 - **[Cashly](https://github.com/byescaleira/cashly)** &nbsp;<img alt="Platforms: iOS, iPadOS" src="https://img.shields.io/badge/iOS%20%7C%20iPadOS-0A8F6A" height="18"><br>
   A private budget app. Budgets show your pace, an expense takes a moment to record, and the month gets a forecast. No account and no bank login.
 - **Magnetly** &nbsp;<img alt="Platforms: iOS, iPadOS, macOS, visionOS" src="https://img.shields.io/badge/iOS%20%7C%20iPadOS%20%7C%20macOS%20%7C%20visionOS-B72C8C" height="18"><br>
-  A download manager for iPhone, iPad, Mac and Apple Vision Pro.
+  A download manager for Apple devices. Downloads keep going in the background, and you get a notice when a file is ready.
 - **Tably** &nbsp;<img alt="Platforms: iOS, iPadOS, macOS, tvOS, visionOS" src="https://img.shields.io/badge/iOS%20%7C%20iPadOS%20%7C%20macOS%20%7C%20tvOS%20%7C%20visionOS-D9480F" height="18"><br>
   An unofficial TabNews client, native on every Apple screen. Read, vote and post without the browser.
 - **[Fiscal](https://github.com/byescaleira/fiscal)** &nbsp;<img alt="Platforms: iOS, iPadOS, macOS, visionOS" src="https://img.shields.io/badge/iOS%20%7C%20iPadOS%20%7C%20macOS%20%7C%20visionOS-6941D9" height="18"><br>
